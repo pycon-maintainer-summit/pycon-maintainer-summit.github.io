@@ -39,7 +39,7 @@ You are welcome to submit to both, even the same proposal.
 
 - Call for proposals closes: January 16, 2027
 - Speaker notifications: February 1, 2027
-- PyCon US travel grant applications: December 8, 2026 to February 19, 2027
+- PyCon US travel grant applications: December 15, 2026 to February 19, 2027
 
 Sessions are in person, and acceptance does not include funding to attend. If
 you need help with the cost, apply early for a PyCon US travel grant.
