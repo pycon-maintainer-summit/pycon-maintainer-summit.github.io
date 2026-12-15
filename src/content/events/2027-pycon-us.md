@@ -19,7 +19,7 @@ milestones:
   - label: "Speaker notifications sent"
     date: 2027-02-01
   - label: "PyCon US registration and Travel Grant applications open"
-    date: 2026-12-08
+    date: 2026-12-15
   - label: "PyCon US Travel Grant applications close"
     date: 2027-02-19
 ---

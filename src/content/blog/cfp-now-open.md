@@ -1,6 +1,7 @@
 ---
 title: "The Maintainer Summit 2027 Call for Proposals is now open"
 date: 2026-11-24
+updated: 2026-12-15
 authors: ["mariatta-wijaya"]
 summary: "Propose a talk or lightning talk for the 2027 Maintainer Summit by January 16, 2027."
 tags: ["announcement", "cfp"]
@@ -39,7 +40,9 @@ You are welcome to submit to both, even the same proposal.
 
 - Call for proposals closes: January 16, 2027
 - Speaker notifications: February 1, 2027
-- PyCon US travel grant applications: December 8, 2026 to February 19, 2027
+- PyCon US travel grant applications: December 15, 2026 to February 19, 2027
+
+*Updated December 15, 2026: an earlier version of this post gave the travel grant opening date as December 8.*
 
 Sessions are in person, and acceptance does not include funding to attend. If
 you need help with the cost, apply early for a PyCon US travel grant.

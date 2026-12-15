@@ -23,7 +23,7 @@ Important dates. To keep them in your calendar,
 or download the [.ics file](/events/calendar.ics). For 2027:
 
 - Call for proposals opens: November 24, 2026
-- PyCon US registration and travel grant applications open: December 8, 2026
+- PyCon US registration and travel grant applications open: December 15, 2026
 - Call for proposals closes: January 16, 2027
 - Speaker notifications: February 1, 2027
 - PyCon US travel grant applications close: February 19, 2027
