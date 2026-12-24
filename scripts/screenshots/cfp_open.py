@@ -7,13 +7,16 @@ with ``manage.py shell < cfp_open.py`` (run.sh does this). The preset leaves
 - Talk (15 minutes) and Lightning talk (5 minutes, the Tools Track) are the
   only kinds open for proposals;
 - prerequisites and language are not asked;
+- a proposal's speakers can invite two co-presenters;
 - two questions of the summit's own about the session, both links,
   optional, and read only by the organizers and reviewers;
 - the summit's intro at the top of the form.
 
 It also adds ``new_speaker``, an account with a verified email address and
 no proposals yet, for the screenshots of someone proposing for the first
-time. Password: password123, like every preset account.
+time, and ``demo_organizer``, an invented member of the Organizers team, so
+no real organizer's name is in a screenshot. Password: password123, like
+every preset account.
 
 Keep this in step with the instance's Speaker settings and Proposal
 questions pages: the screenshots are only as true as this file.
@@ -29,6 +32,9 @@ from django.contrib.auth.models import User
 from portal.models import Conference
 from portal_account.models import PortalProfile
 from speakers.models import ProposalQuestion, SessionType, SpeakerSettings
+from volunteer.constants import ApplicationStatus
+from volunteer.models import Team, VolunteerProfile
+from volunteer.permission_presets import ORGANIZERS
 
 YEAR = 2027
 OPEN_KINDS = {"TALK": 15, "LIGHTNING": 5}
@@ -69,6 +75,7 @@ settings = SpeakerSettings.objects.filter(conference=edition).update(
     proposals_open=True,
     asks_prerequisites=False,
     asks_language=False,
+    max_co_presenter_invitations=2,
     proposals_intro_md=INTRO,
 )
 if settings != 1:
@@ -88,19 +95,37 @@ for order, label in enumerate(QUESTIONS, start=1):
         },
     )
 
-user, _ = User.objects.get_or_create(
-    username="new_speaker",
-    defaults={"email": "new.speaker@example.org", "first_name": "Alex"},
+
+def add_user(username, email, first_name, last_name=""):
+    user, _ = User.objects.get_or_create(
+        username=username,
+        defaults={"email": email, "first_name": first_name, "last_name": last_name},
+    )
+    user.set_password("password123")
+    user.save()
+    EmailAddress.objects.update_or_create(
+        user=user,
+        email=user.email,
+        defaults={"verified": True, "primary": True},
+    )
+    PortalProfile.objects.update_or_create(
+        user=user, defaults={"coc_agreement": True, "tos_agreement": True}
+    )
+    return user
+
+
+add_user("new_speaker", "new.speaker@example.org", "Alex")
+organizer = add_user(
+    "demo_organizer", "robin.lambda@example.org", "Robin", "Lambda"
 )
-user.set_password("password123")
-user.save()
-EmailAddress.objects.update_or_create(
-    user=user,
-    email=user.email,
-    defaults={"verified": True, "primary": True},
+profile, _ = VolunteerProfile.objects.get_or_create(
+    user=organizer,
+    conference=edition,
+    defaults={
+        "application_status": ApplicationStatus.APPROVED,
+        "availability_hours_per_week": 4,
+    },
 )
-PortalProfile.objects.update_or_create(
-    user=user, defaults={"coc_agreement": True, "tos_agreement": True}
-)
+profile.teams.add(Team.objects.get(conference=edition, short_name=ORGANIZERS))
 
 print(f"{edition}: proposals open for", ", ".join(OPEN_KINDS), "- sign in as new_speaker")

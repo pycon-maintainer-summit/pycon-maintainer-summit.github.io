@@ -73,7 +73,7 @@ Proposals are submitted through the summit's
 You sign in with an account, or create one, using an email address you check
 regularly; that is how we will reach you.
 
-![The proposal page when you are signed out, with buttons to create an account or sign in](/images/docs/cfp-guide/propose-signed-out.png)
+<a href="/images/docs/cfp-guide/propose-signed-out.png"><img src="/images/docs/cfp-guide/propose-signed-out.png" alt="The proposal page when you are signed out, with buttons to create an account or sign in" width="450" height="297" style="height: auto" /></a>
 
 ### About you
 
@@ -88,7 +88,7 @@ Foundation channels, including social media.
 The Affiliations section at the end is for the organizers only and is not
 published. Mention your affiliations in the bio if you want them shown.
 
-![The About you part of the form, with display name, pronouns, bio, headshot, location, links and affiliations](/images/docs/cfp-guide/about-you.png)
+<a href="/images/docs/cfp-guide/about-you.png"><img src="/images/docs/cfp-guide/about-you.png" alt="The About you part of the form, with display name, pronouns, bio, headshot, location, links and affiliations" width="450" height="656" style="height: auto" /></a>
 
 ### Your session
 
@@ -109,9 +109,21 @@ Then the form asks about your session:
 - **Links to previous presentations.** Optional. Slides or videos of
   talks you have given before, if you have any.
 
-Only the organizers see your answers to the two link questions.
+Your answers to the two link questions are not published. The organizers,
+the people reviewing proposals and your co-presenters can read them.
 
-![The Your session part of the form, filled in for a lightning talk: kind of session, title, summary, outline, audience, level and the two link questions](/images/docs/cfp-guide/your-session.png)
+<a href="/images/docs/cfp-guide/your-session.png"><img src="/images/docs/cfp-guide/your-session.png" alt="The Your session part of the form, filled in for a lightning talk: kind of session, title, summary, outline, audience, level and the two link questions" width="450" height="635" style="height: auto" /></a>
+
+### Co-presenters
+
+If you present with someone, give their name and email address in the
+Co-presenters part at the end of the form, or leave it empty. You can add at
+most two. We write to them when you send the proposal. You can also add them later: see
+[Adding a co-presenter](#adding-a-co-presenter).
+
+<a href="/images/docs/cfp-guide/co-presenters-form.png"><img src="/images/docs/cfp-guide/co-presenters-form.png" alt="The Co-presenters part of the form, with a name and an email address filled in, an Add another button, and Send the proposal below" width="450" height="175" style="height: auto" /></a>
+
+### After you send it
 
 If your session is accepted, the kind, title, summary, outline, audience
 and level appear on the public program, so write them for the people who
@@ -121,11 +133,65 @@ You are welcome to submit the same proposal you sent to the main PyCon US
 program. Doing so does not affect your chances with either the PyCon US
 Program Committee or the summit.
 
-You can submit up to three proposals. If you want to submit more,
+You can have up to three proposals waiting for an answer, counting the ones
+you have agreed to co-present. If you want to submit more,
 please withdraw another one first from **My proposals**, where you can
 also edit a proposal while it waits for an answer.
 
-![My proposals, showing one lightning talk pending review with Edit and Withdraw buttons](/images/docs/cfp-guide/my-proposals.png)
+<a href="/images/docs/cfp-guide/my-proposals.png"><img src="/images/docs/cfp-guide/my-proposals.png" alt="My proposals, showing one lightning talk pending review with Edit and Withdraw buttons" width="450" height="134" style="height: auto" /></a>
+
+## Adding a co-presenter
+
+You can add at most two co-presenters to a session. If you have more
+presenters, [let us know](#questions) and we will work it out with you.
+
+Video walkthrough on how to add a co-presenter to your proposal:
+
+<video controls preload="none" playsinline width="1024" height="640" style="width: 100%; height: auto" poster="/videos/docs/co-presenter.jpg" aria-label="Adding a co-presenter to a proposal, and the co-presenter accepting">
+  <source src="/videos/docs/co-presenter.mp4" type="video/mp4" />
+  <a href="/videos/docs/co-presenter.mp4">Download the video</a>
+</video>
+
+### Invite them
+
+1. Sign in to the [summit's web app](https://maintainer-summit.us.pycon.org/)
+   and open **My proposals**.
+2. Choose **Edit** next to your proposal.
+3. Open the **Co-presenters** tab. If you changed anything on the
+   **Details** tab, save it first: sending an invitation reloads the page.
+4. Give their name and email address, and choose **Send the invitation**.
+
+<a href="/images/docs/cfp-guide/co-presenters-tab.png"><img src="/images/docs/cfp-guide/co-presenters-tab.png" alt="The edit page of a proposal, on the Co-presenters tab, with a name and an email address filled in and the Send the invitation button" width="450" height="254" style="height: auto" /></a>
+
+They show as **Invited** until they answer. Your proposal does not wait for
+them: it is already with the organizers.
+
+<a href="/images/docs/cfp-guide/co-presenter-invited.png"><img src="/images/docs/cfp-guide/co-presenter-invited.png" alt="The Co-presenters tab after sending, listing Juno Kwargs as Invited, with a Cancel button" width="450" height="98" style="height: auto" /></a>
+
+If you got the address wrong or changed your mind, choose **Cancel** next to
+their name. The link in their email stops working, and you can invite someone
+else.
+
+### What your co-presenter does
+
+1. They open the email and choose **Accept or decline the invitation**. The
+   link is personal to them and works for 14 days. If it runs out, cancel the
+   invitation and send a new one.
+2. They read what the proposal is about, and choose **Accept the invitation**
+   or **Decline**. Accepting signs them in, and creates an account if they do
+   not have one.
+3. The first time, they agree to the code of conduct and the terms of
+   service.
+
+<a href="/images/docs/cfp-guide/co-presenter-invitation.png"><img src="/images/docs/cfp-guide/co-presenter-invitation.png" alt="The invitation page a co-presenter sees, with the proposal's title and summary and the buttons Accept the invitation and Decline" width="450" height="307" style="height: auto" /></a>
+
+Once they accept, they show as **Accepted**. They can read and edit the
+proposal like you can, including your answers to the questions about the
+session, and they get the organizers' answer too. If they decline, we email
+you.
+
+We do not ask your co-presenter for a bio yet. If your proposal is accepted,
+they get speaker pages of their own, where they can add a bio and a headshot.
 
 ## How we choose
 
