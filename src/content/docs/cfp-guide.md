@@ -144,6 +144,7 @@ also edit a proposal while it waits for an answer.
 
 You can add at most two co-presenters to a session. If you have more
 presenters, [let us know](#questions) and we will work it out with you.
+You can add co-presenters only while the proposal is pending review. 
 
 Video walkthrough on how to add a co-presenter to your proposal:
 
