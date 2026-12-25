@@ -5,6 +5,11 @@ order: 40
 audience: "organizer"
 ---
 
+## Inviting speakers
+
+To ask someone personally to propose a session, see
+[Inviting Someone to Propose](/docs/invite-speakers/).
+
 ## Important dates and the calendar feed
 
 Each edition's dates live in the `milestones` list in the front matter of
