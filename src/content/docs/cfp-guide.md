@@ -114,6 +114,14 @@ the people reviewing proposals and your co-presenters can read them.
 
 <a href="/images/docs/cfp-guide/your-session.png"><img src="/images/docs/cfp-guide/your-session.png" alt="The Your session part of the form, filled in for a lightning talk: kind of session, title, summary, outline, audience, level and the two link questions" width="450" height="635" style="height: auto" /></a>
 
+If your session is accepted, the kind, title, summary, outline, audience
+and level appear on the public program, so write them for the people who
+will attend.
+
+You are welcome to submit the same proposal you sent to the main PyCon US
+program. Doing so does not affect your chances with either the PyCon US
+Program Committee or the summit.
+
 ### Co-presenters
 
 If you present with someone, give their name and email address in the
@@ -123,15 +131,7 @@ most two. We write to them when you send the proposal. You can also add them lat
 
 <a href="/images/docs/cfp-guide/co-presenters-form.png"><img src="/images/docs/cfp-guide/co-presenters-form.png" alt="The Co-presenters part of the form, with a name and an email address filled in, an Add another button, and Send the proposal below" width="450" height="175" style="height: auto" /></a>
 
-### After you send it
-
-If your session is accepted, the kind, title, summary, outline, audience
-and level appear on the public program, so write them for the people who
-will attend.
-
-You are welcome to submit the same proposal you sent to the main PyCon US
-program. Doing so does not affect your chances with either the PyCon US
-Program Committee or the summit.
+### Proposal limit and edits
 
 You can have up to three proposals waiting for an answer, counting the ones
 you have agreed to co-present. If you want to submit more,
@@ -144,7 +144,7 @@ also edit a proposal while it waits for an answer.
 
 You can add at most two co-presenters to a session. If you have more
 presenters, [let us know](#questions) and we will work it out with you.
-You can add co-presenters only while the proposal is pending review. 
+You can add co-presenters only while the proposal is pending review.
 
 Video walkthrough on how to add a co-presenter to your proposal:
 
@@ -189,7 +189,8 @@ else.
 Once they accept, they show as **Accepted**. They can read and edit the
 proposal like you can, including your answers to the questions about the
 session, and they get the organizers' answer too. If they decline, we email
-you.
+you. Their invitation still takes one of the two places until you choose
+**Cancel** next to their name.
 
 We do not ask your co-presenter for a bio yet. If your proposal is accepted,
 they get speaker pages of their own, where they can add a bio and a headshot.
